@@ -1,0 +1,11 @@
+rhino3dm>=8.0      # McNeel resmi kütüphanesi: .3dm (Rhino / Matrix) okuma-yazma
+trimesh>=4.0       # mesh analizi, onarım, hacim, kalınlık ölçümü
+manifold3d>=3.0    # sağlam (watertight) boolean / revolve geometri motoru
+numpy-stl>=3.0
+numpy
+scipy
+shapely
+networkx
+rtree
+pytest
+matplotlib         # PNG önizleme

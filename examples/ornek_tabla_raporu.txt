@@ -1,0 +1,25 @@
+== alyans_6gr ==
+Kapalı (watertight): EVET | parça sayısı: 1 | üçgen: 48640
+Ölçüler (X×Y×Z): 20.571 × 5.000 × 20.571 mm | katman: 1286 × 16 µm
+Hacim: 458.02 mm³ | yüzey: 743.8 mm² | mum: 0.435 g
+En ince kesit: 1.427 mm | ince alan: %0.0
+Metal gramajı (net parça / döküme hazırlanacak):
+  14 Ayar Sarı Altın (585)            6.000 g   (8.10 g)
+
+== tektas_prong_5.12mm_d16.87 ==
+Kapalı (watertight): EVET | parça sayısı: 1 | üçgen: 92860
+Ölçüler (X×Y×Z): 20.468 × 5.513 × 24.570 mm | katman: 1536 × 16 µm
+Hacim: 394.03 mm³ | yüzey: 688.8 mm² | mum: 0.374 g
+En ince kesit: 0.800 mm | ince alan: %0.0
+Metal gramajı (net parça / döküme hazırlanacak):
+  14 Ayar Sarı Altın (585)            5.162 g   (6.97 g)
+
+== tektas_bezel_6.00mm_d16.87 ==
+Kapalı (watertight): EVET | parça sayısı: 1 | üçgen: 89606
+Ölçüler (X×Y×Z): 20.468 × 7.599 × 24.255 mm | katman: 1516 × 16 µm
+Hacim: 474.43 mm³ | yüzey: 803.2 mm² | mum: 0.451 g
+En ince kesit: 0.769 mm | ince alan: %0.0
+Metal gramajı (net parça / döküme hazırlanacak):
+  14 Ayar Sarı Altın (585)            6.215 g   (8.39 g)
+
+Tabla: 30 parça, yükseklik 7.713 mm, 483 katman. Büzülme payı %1.5 uygulandı.
